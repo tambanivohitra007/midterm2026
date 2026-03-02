@@ -1,7 +1,6 @@
 # midterm2026
 
 ## Campus Facility Booking App
-
 ## Implementation Plan (Exam Blueprint)
 
 ------------------------------------------------------------------------
